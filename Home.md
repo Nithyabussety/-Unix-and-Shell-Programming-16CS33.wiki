@@ -1,6 +1,6 @@
 Welcome to the -Unix-and-Shell-Programming-16CS33 wiki!
 1. **ulockmgr_server**:
-              Filesystem  in  Userspace  (FUSE) is a simple interface for userspace programs to export a virtual filesystem to the Linux kernel. It also aims to provide a secure  method  for  non privileged users to create and mount their own filesystem implementation. ulockmgr_server is the Userspace Lock Manager Server for FUSE filesystems.
+              # Filesystem  in  Userspace  (FUSE) is a simple interface for userspace programs to export a virtual filesystem to the Linux kernel. It also aims to provide a secure  method  for  non privileged users to create and mount their own filesystem implementation. ulockmgr_server is the Userspace Lock Manager Server for FUSE filesystems.
 
 
 
