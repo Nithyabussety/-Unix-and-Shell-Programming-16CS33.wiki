@@ -10,3 +10,4 @@
             The unicode_start command will put the keyboard and console into Unicode (UTF-8) mode. 
             For the keyboard this means that one can attach 16-bit U+xxxx values to keyboard keys using loadkeys(1), and have these appear as UTF-8 input to user programs. Also, that one can type hexadecimal Alt-xxxx using the numeric keypad, and again produce UTF-8.
           For the console this means that the kernel expects UTF-8 output from user programs, and displays the output accordingly.
+(https://user-images.githubusercontent.com/43372399/46863066-09a17e80-ce34-11e8-90bb-2a8b8cd925a5.jpg)
